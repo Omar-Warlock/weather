@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+body {
+  height: 100vh;
+  display: grid;
+  font-family: "Rubik", sans-serif;
+  background-color: #0b131e;
+}
