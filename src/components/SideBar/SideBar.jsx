@@ -5,7 +5,7 @@ import { sidebarLinks } from "../../data/data";
 
 function SideBar() {
   return (
-    <div className="col-start-1 col-end-auto bg-slate-800 flex flex-col gap-y-10 py-6 px-2  rounded-3xl">
+    <div className="bg-slate-800 flex flex-col gap-y-10 py-6 px-2  rounded-3xl">
       <Link to={"/"}>
         <img src={mainImg} className="w-22 h-22" alt="umbrella icon" />
       </Link>

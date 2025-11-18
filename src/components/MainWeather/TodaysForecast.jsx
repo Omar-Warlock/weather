@@ -1,4 +1,4 @@
-import { todayForecast } from "../../data/data"; // عدّل المسار حسب مكان الكمبوننت
+import { todayForecast } from "../../data/data";
 
 function TodaysForecast() {
   return (
@@ -12,7 +12,11 @@ function TodaysForecast() {
             className="mt-6 flex-1 flex flex-col items-center gap-4 justify-center border-r border-slate-700 last:border-r-0 px-4"
           >
             <p>{Number.parseInt(hour.time) + ":00" + "PM"}</p>
-            <img src={hour.icon} alt="weather icon" className="w-24 h-24" />
+            <img
+              src={hour.icon}
+              alt="weather icon"
+              className="xl:w-22 xl:h-22 lg:w-15 lg:h-15"
+            />
             <p className="text-white text-3xl">{hour.temp}°</p>
           </div>
         ))}

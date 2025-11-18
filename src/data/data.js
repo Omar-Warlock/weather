@@ -47,3 +47,13 @@ export const airConditions = [
   { label: "UV Index", value: "5", icon: "sunny-outline" },
   { label: "Chance of Rain", value: "0%", icon: "rainy-outline" },
 ];
+
+export const weeklyData = [
+  { day: "Today", icon: "sunny-outline", status: "Sunny", max: 36, min: 22 },
+  { day: "Tue", icon: "sunny-outline", status: "Sunny", max: 37, min: 21 },
+  { day: "Wed", icon: "sunny-outline", status: "Sunny", max: 37, min: 21 },
+  { day: "Thu", icon: "cloud-outline", status: "Cloudy", max: 37, min: 21 },
+  { day: "Fri", icon: "cloud-outline", status: "Cloudy", max: 37, min: 21 },
+  { day: "Sat", icon: "rainy-outline", status: "Rainy", max: 37, min: 21 },
+  { day: "Sun", icon: "sunny-outline", status: "Sunny", max: 37, min: 21 },
+];

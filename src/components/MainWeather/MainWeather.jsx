@@ -1,4 +1,4 @@
-import { mainWeather } from "../../data/data"; // استورد بياناتك
+import { mainWeather } from "../../data/data";
 
 function MainWeather() {
   return (
